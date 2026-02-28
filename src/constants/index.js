@@ -28,14 +28,44 @@ import {
 
 export const skills = [
     {
+        imageUrl: react,
+        name: "React",
+        type: "Frontend",
+    },
+    {
+        imageUrl: nodejs,
+        name: "Node.js",
+        type: "Backend",
+    },
+    {
+        imageUrl: mongodb,
+        name: "MongoDB",
+        type: "Database",
+    },
+    {
+        imageUrl: html,
+        name: "HTML",
+        type: "Frontend",
+    },
+    {
         imageUrl: css,
         name: "CSS",
         type: "Frontend",
     },
     {
-        imageUrl: express,
-        name: "Express",
-        type: "Backend",
+        imageUrl: javascript,
+        name: "JavaScript",
+        type: "Frontend",
+    },
+    {
+        imageUrl: typescript,
+        name: "TypeScript",
+        type: "Frontend",
+    },
+    {
+        imageUrl: tailwindcss,
+        name: "Tailwind CSS",
+        type: "Frontend",
     },
     {
         imageUrl: git,
@@ -46,139 +76,76 @@ export const skills = [
         imageUrl: github,
         name: "GitHub",
         type: "Version Control",
-    },
-    {
-        imageUrl: html,
-        name: "HTML",
-        type: "Frontend",
-    },
-    {
-        imageUrl: javascript,
-        name: "JavaScript",
-        type: "Frontend",
-    },
-    {
-        imageUrl: mongodb,
-        name: "MongoDB",
-        type: "Database",
-    },
-    {
-        imageUrl: motion,
-        name: "Motion",
-        type: "Animation",
-    },
-    {
-        imageUrl: mui,
-        name: "Material-UI",
-        type: "Frontend",
-    },
-    {
-        imageUrl: nextjs,
-        name: "Next.js",
-        type: "Frontend",
-    },
-    {
-        imageUrl: nodejs,
-        name: "Node.js",
-        type: "Backend",
-    },
-    {
-        imageUrl: react,
-        name: "React",
-        type: "Frontend",
-    },
-    {
-        imageUrl: redux,
-        name: "Redux",
-        type: "State Management",
-    },
-    {
-        imageUrl: sass,
-        name: "Sass",
-        type: "Frontend",
-    },
-    {
-        imageUrl: tailwindcss,
-        name: "Tailwind CSS",
-        type: "Frontend",
-    },
-    {
-        imageUrl: typescript,
-        name: "TypeScript",
-        type: "Frontend",
     }
 ];
 
 export const experiences = [
     {
-        title: "React.js Developer",
-        company_name: "Starbucks",
-        icon: starbucks,
+        title: "Head of Innovation",
+        company_name: "NCS China – Singtel Company",
+        icon: starbucks, // Placeholder icon
         iconBg: "#accbe1",
-        date: "March 2020 - April 2021",
+        date: "3/2021 - 6/2024",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Innovation Leadership: Directed initiatives in Deep Learning, Data Analytics, GenAI, Digital Twin, Blockchain, and Robotics with P&L responsibility.",
+            "Revenue Growth: Founded an Innovation Center, generating multimillion-dollar opportunities across the Greater Bay Area.",
+            "Strategic Partnerships: Established partnerships in blockchain, fintech, smart manufacturing, and 5G.",
+            "Key Projects: Led AliCloud Data Platform, Digital Human Platform, and Blockchain Finance Solutions in Brunei.",
         ],
     },
     {
-        title: "React Native Developer",
-        company_name: "Tesla",
-        icon: tesla,
+        title: "Senior Managing Consultant",
+        company_name: "IBM Hong Kong, GBS",
+        icon: tesla, // Placeholder icon
         iconBg: "#fbc3bc",
-        date: "Jan 2021 - Feb 2022",
+        date: "3/2019 - 3/2021",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Practice Building: Established Blockchain, Robotic Automation, and Cognitive Strategy practice.",
+            "Go-to-Market Strategy: Developed strategies in Real Estate, reclaiming key accounts and achieving 2M USD revenue.",
+            "Smart City Leadership: Led Smart City and Smart Building projects for Real Estate and Industrial sectors.",
         ],
     },
     {
-        title: "Web Developer",
-        company_name: "Shopify",
-        icon: shopify,
+        title: "Chief Product Manager",
+        company_name: "A Startup company (HKSTP Incubated)",
+        icon: shopify, // Placeholder icon
         iconBg: "#b7e4c7",
-        date: "Jan 2022 - Jan 2023",
+        date: "3/2018 - 3/2019",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Venture Pitching & Growth: Secured $2M in funding and driving company valuation to over $50M.",
+            "Innovation Management: Spearheaded development of AI, IoT, and Blockchain projects.",
+            "Technical Team Building: Built and led cross-functional teams, driving technical innovation and strategic roadmaps.",
         ],
     },
     {
-        title: "Full stack Developer",
-        company_name: "Meta",
-        icon: meta,
+        title: "Senior Managing Consultant",
+        company_name: "IBM China, GBS",
+        icon: meta, // Placeholder icon
         iconBg: "#a2d2ff",
-        date: "Jan 2023 - Present",
+        date: "5/2015 - 3/2018",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Agile Transformation Leadership: Directed Agile adoption across client projects, enhancing delivery efficiency.",
+            "Practice Growth: Expanded consulting practice from 85 to 360 staff in 18 months.",
+            "Technology & Mobile Strategy: Developed strategies in mobile, IoT, and AI for automotive and retail sectors.",
         ],
     },
 ];
 
 export const socialLinks = [
     {
-        name: 'Contact',
+        name: 'Email',
         iconUrl: contact,
-        link: '/contact',
+        link: 'mailto:alan.youngcy@gmail.com',
     },
     {
         name: 'GitHub',
         iconUrl: github,
-        link: 'https://github.com/basedhound',
+        link: 'https://github.com/alan-young', // Placeholder
     },
     {
         name: 'LinkedIn',
         iconUrl: linkedin,
-        link: 'https://www.linkedin.com/in/fvukelic',
+        link: 'https://www.linkedin.com/in/alan-young', // Placeholder
     }
 ];
 
@@ -186,43 +153,43 @@ export const projects = [
     {
         iconUrl: pricewise,
         theme: 'btn-back-red',
-        name: 'Amazon Price Tracker',
-        description: 'Developed a web application that tracks and notifies users of price changes for products on Amazon, helping users find the best deals.',
-        link: 'https://github.com/basedhound',
+        name: 'AliCloud Data Platform',
+        description: 'Led design and deployment for a Singaporean gambling client, implementing advanced data modeling and analytics for enhanced decision-making.',
+        link: '#',
     },
     {
         iconUrl: threads,
         theme: 'btn-back-green',
-        name: 'Full Stack Threads Clone',
-        description: 'Created a full-stack replica of the popular discussion platform "Threads," enabling users to post and engage in threaded conversations.',
-        link: 'https://github.com/basedhound',
+        name: 'Digital Human Platform',
+        description: 'Developed TTS/STT and LLM-based knowledge retrieval capabilities with OpenAI, showcased at major conferences.',
+        link: '#',
     },
     {
         iconUrl: car,
         theme: 'btn-back-blue',
-        name: 'Car Finding App',
-        description: 'Designed and built a mobile app for finding and comparing cars on the market, streamlining the car-buying process.',
-        link: 'https://github.com/basedhound',
+        name: 'Blockchain Finance Solutions',
+        description: 'Launched STO and syndicated loan tokens in Brunei, expanding blockchain applications in finance across Asia.',
+        link: '#',
     },
     {
         iconUrl: snapgram,
         theme: 'btn-back-pink',
-        name: 'Full Stack Instagram Clone',
-        description: 'Built a complete clone of Instagram, allowing users to share photos and connect with friends in a familiar social media environment.',
-        link: 'https://github.com/basedhound',
+        name: 'GenAI Q&A Platform',
+        description: 'Built a GenAI-powered governance platform for the Singapore Institute of Directors, supporting compliance for 500+ directors.',
+        link: '#',
     },
     {
         iconUrl: estate,
         theme: 'btn-back-black',
-        name: 'Real-Estate Application',
-        description: 'Developed a web application for real estate listings, facilitating property searches and connecting buyers with sellers.',
-        link: 'https://github.com/basedhound',
+        name: 'Remote Robotics via Metaverse',
+        description: 'Integrated metaverse technology for remote robot operation in hazardous environments, improving operational safety.',
+        link: '#',
     },
     {
         iconUrl: summiz,
         theme: 'btn-back-yellow',
-        name: 'AI Summarizer Application',
-        description: 'App that leverages AI to automatically generate concise & informative summaries from lengthy text content, or blogs.',
-        link: 'https://github.com/basedhound',
+        name: 'Safety Platform with Video Analytics',
+        description: 'Architected a platform with 33 AI algorithms and multi-modal LLms to automate SOPs and enhance safety.',
+        link: '#',
     }
 ];

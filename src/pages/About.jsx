@@ -13,15 +13,15 @@ const About = () => {
         Hello, I'm{" "}
         <span className="blue-gradient_text font-semibold drop-shadow">
           {" "}
-          Frank
+          Alan Young
         </span>{" "}
         👋
       </h1>
 
       <div className="mt-5 flex flex-col gap-3 text-slate-500">
         <p>
-          Software Engineer based in France, specializing in technical
-          education through hands-on learning and building applications.
+          Innovation leader with expertise in digital transformation, Agile, and AI/GenAI,
+          delivering impactful solutions in APAC, finance, healthcare, and manufacturing.
         </p>
       </div>
 
