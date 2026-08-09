@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/3dfighter",
+      "destination": "/3dfighter/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/3dfighter/",
+      "destination": "https://3dfighter.vercel.app/3dfighter.html"
+    },
+    {
+      "source": "/3dfighter/:path*",
+      "destination": "https://3dfighter.vercel.app/:path*"
+    }
+  ]
+}
