@@ -4,21 +4,23 @@ import {
 } from "react-vertical-timeline-component";
 import { CTA } from "../components";
 import { experiences, skills } from "../constants";
+import CloudContactBackground from "../components/CloudContactBackground";
 import "react-vertical-timeline-component/style.min.css";
 
 const About = () => {
   return (
-    <section className="max-container">
-      <h1 className="head-text">
-        Hello, I'm{" "}
-        <span className="blue-gradient_text font-semibold drop-shadow">
-          {" "}
-          Alan Young
-        </span>{" "}
-        👋
-      </h1>
+    <>
+      <CloudContactBackground />
+      <section className="max-container relative" style={{ zIndex: 10 }}>
+        <h1 className="head-text text-white">
+          Hello, I'm{" "}
+          <span className="blue-gradient_text font-semibold drop-shadow">
+            Alan Young
+          </span>{" "}
+          👋
+        </h1>
 
-      <div className="mt-5 flex flex-col gap-3 text-slate-500">
+      <div className="mt-5 flex flex-col gap-3 text-white">
         <p>
           Innovation leader with expertise in digital transformation, Agile, and AI/GenAI,
           delivering impactful solutions in APAC, finance, healthcare, and manufacturing.
@@ -26,7 +28,7 @@ const About = () => {
       </div>
 
       <div className="py-10 flex flex-col">
-        <h3 className="subhead-text">My Skills</h3>
+        <h3 className="subhead-text text-white">My Skills</h3>
 
         <div className="mt-16 flex flex-wrap gap-12">
           {skills.map((skill) => (
@@ -45,8 +47,8 @@ const About = () => {
       </div>
 
       <div className="py-16">
-        <h3 className="subhead-text">Work Experience.</h3>
-        <div className="mt-5 flex flex-col gap-3 text-slate-500">
+        <h3 className="subhead-text text-white">Work Experience</h3>
+        <div className="mt-5 flex flex-col gap-3 text-white">
           <p>
             I've worked with all sorts of companies, leveling up my skills and
             teaming up with smart people. Here's the rundown:
@@ -60,6 +62,12 @@ const About = () => {
                 key={experience.company_name}
                 date={experience.date}
                 iconStyle={{ background: experience.iconBg }}
+                contentArrowStyle={{ borderRight: '7px solid white' }}
+                contentStyle={{
+                  background: 'white',
+                  color: '#1e293b',
+                }}
+                dateClassName="text-white"
                 icon={
                   <div className="flex justify-center items-center w-full h-full">
                     <img
@@ -105,6 +113,7 @@ const About = () => {
 
       <CTA />
     </section>
+    </>
   );
 };
 

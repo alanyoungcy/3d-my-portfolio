@@ -1,4 +1,4 @@
-import { meta, shopify, starbucks, tesla } from "../assets/images";
+import { meta, shopify, starbucks, tesla, ncs, ibm, hkstp } from "../assets/images";
 import {
     car,
     contact,
@@ -83,7 +83,7 @@ export const experiences = [
     {
         title: "Head of Innovation",
         company_name: "NCS China – Singtel Company",
-        icon: starbucks, // Placeholder icon
+        icon: ncs,
         iconBg: "#accbe1",
         date: "3/2021 - 6/2024",
         points: [
@@ -96,7 +96,7 @@ export const experiences = [
     {
         title: "Senior Managing Consultant",
         company_name: "IBM Hong Kong, GBS",
-        icon: tesla, // Placeholder icon
+        icon: ibm,
         iconBg: "#fbc3bc",
         date: "3/2019 - 3/2021",
         points: [
@@ -108,7 +108,7 @@ export const experiences = [
     {
         title: "Chief Product Manager",
         company_name: "A Startup company (HKSTP Incubated)",
-        icon: shopify, // Placeholder icon
+        icon: hkstp,
         iconBg: "#b7e4c7",
         date: "3/2018 - 3/2019",
         points: [
@@ -120,7 +120,7 @@ export const experiences = [
     {
         title: "Senior Managing Consultant",
         company_name: "IBM China, GBS",
-        icon: meta, // Placeholder icon
+        icon: ibm,
         iconBg: "#a2d2ff",
         date: "5/2015 - 3/2018",
         points: [
@@ -140,12 +140,12 @@ export const socialLinks = [
     {
         name: 'GitHub',
         iconUrl: github,
-        link: 'https://github.com/alan-young', // Placeholder
+        link: 'https://github.com/alanyoungcy',
     },
     {
         name: 'LinkedIn',
         iconUrl: linkedin,
-        link: 'https://www.linkedin.com/in/alan-young', // Placeholder
+        link: 'https://www.linkedin.com/in/ciiotech/',
     }
 ];
 

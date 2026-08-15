@@ -1,22 +1,22 @@
 import { Route, BrowserRouter as Router, Routes } from "react-router-dom";
 
 import { Footer, Navbar } from "./components";
-import { About, Contact, Home, Projects } from "./pages";
+import { About, Contact } from "./pages";
+import Landing from "./pages/Landing";
 
 const App = () => {
   return (
-    <main className="bg-slate-300/20 h-full">
+    <main className="bg-black h-full">
       <Router>
-        <Navbar />
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<Landing />} />
           <Route
             path="/*"
             element={
               <>
+                <Navbar />
                 <Routes>
                   <Route path="/about" element={<About />} />
-                  <Route path="/projects" element={<Projects />} />
                   <Route path="/contact" element={<Contact />} />
                 </Routes>
                 <Footer />

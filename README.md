@@ -2,7 +2,7 @@
     <a href="https://3d-island-fv.vercel.app" target="_blank">
       <img src="public/preview.png" alt="Project Banner">
     </a>
-  <h3 align="center">3D Island Portflio</h3>
+  <h3 align="center">@Solution Portflio</h3>
 </div>
 
 ##  <br /> 📋 <a name="table">Table of Contents</a>

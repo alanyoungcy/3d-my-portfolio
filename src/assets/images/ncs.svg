@@ -1,0 +1,7 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="white"/>
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#E8E8E8" stroke-width="2"/>
+  <!-- Two blue slashes representing NCS logo -->
+  <rect x="60" y="60" width="20" height="80" fill="#4A9EDB" transform="rotate(20 70 100)"/>
+  <rect x="100" y="60" width="20" height="80" fill="#4A9EDB" transform="rotate(20 110 100)"/>
+</svg>

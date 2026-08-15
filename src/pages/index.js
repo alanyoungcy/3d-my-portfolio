@@ -1,6 +1,5 @@
-import Home from "./Home";
 import About from "./About";
-import Projects from "./Projects";
 import Contact from "./Contact";
+import Landing from "./Landing";
 
-export { Home, About, Projects, Contact };
+export { About, Contact, Landing };
