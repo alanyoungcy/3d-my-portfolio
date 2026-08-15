@@ -1,6 +1,5 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { ScrollExperience } from "../experiences/ScrollExperience";
-import * as THREE from "three";
 
 const Landing = () => {
   const [hasStarted, setHasStarted] = useState(false);
